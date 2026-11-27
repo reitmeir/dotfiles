@@ -2,7 +2,7 @@
 # name: LaTeX Template
 # uuid: latex_template
 # key: __
-# condition: t
+# condition: (not (bound-and-true-p emacs-everywhere-mode))
 # --
 \documentclass{`(yas-choose-value '("article" "book" "scrartcl" "scrbook" "kaobook"))`}
 

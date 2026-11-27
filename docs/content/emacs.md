@@ -746,7 +746,7 @@ I've changed my mind on this multiple times, which is why this paragraph of docu
   (with-syntax-table my-syntax-table (funcall oldfun)))
 ```
 
-This advice makes YAS think that a backslash has [syntax class](https://www.gnu.org/software/emacs/manual/html_node/elisp/Syntax-Class-Table.html) word while detecting the begining of a snippet. In practice this means that backslashes will always be viewed as a part of the (potential) snippet key. For example, if `bla` is a snippet key that expands to `blub`, then `\​bla` will not expand (assuming there is no different snippet with key `\​bla`). The big advantage of this is that I can have e.g. a snippet that auto-expands from `sqrt` to `\​sqrt{}` without screwing things up whenever I type the full command manually after all.
+This advice makes YAS think that a backslash has [syntax class](https://www.gnu.org/software/emacs/manual/html_node/elisp/Syntax-Class-Table.html) word while detecting the beginning of a snippet. In practice this means that backslashes will always be viewed as a part of the (potential) snippet key. For example, if `bla` is a snippet key that expands to `blub`, then `\​bla` will not expand (assuming there is no different snippet with key `\​bla`). The big advantage of this is that I can have e.g. a snippet that auto-expands from `sqrt` to `\​sqrt{}` without screwing things up whenever I type the full command manually after all.
 
 
 #### Keybindings (and avoiding remappings) {#keybindings--and-avoiding-remappings}
